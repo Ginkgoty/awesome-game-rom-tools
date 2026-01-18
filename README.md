@@ -60,7 +60,7 @@ The `.3ds` file extension was previously used to denote 3DS game ROMs. In modern
 
 3DS-Converters includes a set of tools for converting 3DS ROM formats. It can conveniently perform conversions as needed. However, please note one thing: *CIA files are sometimes encrypted*, and encrypted CIAs cannot be directly converted to 3DS/CCI; before doing so, remember to decrypt them first.
 
-![3DS-Converters](./images/1.2.1.png){width=50%}
+<img src="./images/1.2.1.png" alt="3DS-Converters" width="50%">
 
 #### 1.2.2 Batch CIA 3DS Decryptor Redux
 
@@ -68,7 +68,7 @@ Batch CIA 3DS Decryptor Redux is a very classic tool that can directly convert a
 
 However, if it’s a batch of unencrypted CIA files, please consider `3DS-Converters` first.
 
-![Batch CIA 3DS Decryptor Redux](./images/1.2.2.png){width=50%}
+<img src="./images/1.2.2.png" alt="Batch CIA 3DS Decryptor Redux" width="50%">
 
 ---
 
@@ -140,4 +140,4 @@ Yes, CEMU itself can be used to convert ROM formats; the WUA format was initiate
 
 In Cemu's Title Manager, it's easy to convert ROM into WUA format.
 
-![alt text](images/2.2.2.jpg){width=70%}
+<img src="images/2.2.2.jpg" alt="Cemu Convert to WUA" width="70%">
