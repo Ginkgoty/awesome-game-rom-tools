@@ -1,0 +1,10 @@
+log/
+logs/
+*.log
+*.cia
+*.cci
+*.3ds
+*.wua
+*.wup
+*.wud
+*.wux
